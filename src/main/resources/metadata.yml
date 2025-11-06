@@ -1,0 +1,13 @@
+name: "Message-Command"
+id: "message-command"
+description: "Sends a message when entering a command."
+author: "YoClousi"
+version: "%PROJECT_VERSION%"
+environment: "server" # or client, or both
+license: "MIT"
+contacts: "https://github.com/YoClousi/"
+entrypoints:
+  - "com.clousi.mc.Main"
+dependencies:
+  pz-core: ">=41.78.16"
+  avrix-loader: ">=1.5.2"

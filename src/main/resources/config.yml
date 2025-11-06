@@ -1,0 +1,22 @@
+# <PLAYER> - player nickname
+# <SPACE> - space
+# <LINE> - line
+
+# How to work the <LINE> ?
+
+# Without <LINE> :
+# "Hello, Dear <PLAYER> !"
+# output:
+# " <previous message>
+# "Hello, Dear Clousi!"
+
+# With <LINE> :
+# "<LINE> Hello, Dear <PLAYER> !"
+# output:
+# "<previous message>"
+#
+# "Hello, Dear Clousi!"
+
+# Your Text:
+Text:
+  - "<RGB:1,1,1> HEY!, <SPACE> <RGB:0.4,0.5,0.8> <PLAYER> <RGB:1,1,1> !"
